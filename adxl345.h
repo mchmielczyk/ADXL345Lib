@@ -18,8 +18,8 @@
 #define ADXL345_OFSY 				0x1F //Y-axis offse
 #define ADXL345_OFSZ 				0x20 //Z-axis offset
 #define ADXL345_DUR 				0x21 //Tap duration
-#define ADXL345_Latent 				0x22 //Tap latency
-#define ADXL345_Window 				0x23 //Tap window
+#define ADXL345_LATENT 				0x22 //Tap latency
+#define ADXL345_WINDOW 				0x23 //Tap window
 #define ADXL345_THRESH_ACT 			0x24 //Activity threshold
 #define ADXL345_THRESH_INACT 		0x25 //Inactivity threshold
 #define ADXL345_TIME_INACT 			0x26 //Inactivity time
